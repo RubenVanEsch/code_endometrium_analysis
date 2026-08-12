@@ -1,0 +1,10 @@
+# Input data and generated figures
+resources/*
+!resources/.gitkeep
+plots/*
+!plots/.gitkeep
+
+# Notebook and R session cruft
+.ipynb_checkpoints/
+.Rhistory
+.RData

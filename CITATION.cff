@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "Analysis code for: Human Embryo Implantation involves Fusion with the Endometrial Epithelium"
+abstract: >-
+  Jupyter notebooks for the single-cell analysis of endometrium organoids,
+  their integration with the adult endometrium epithelial atlas, and the
+  fusion-gene expression analyses reported in the accompanying manuscript.
+type: software
+license: MIT
+repository-code: "https://github.com/RubenVanEsch/code_endometrium_analysis"
+
+# ---------------------------------------------------------------------------
+# Authors of the CODE in this repository. This is deliberately NOT the full
+# paper author list -- it credits who wrote and ran these notebooks.
+# Add or remove entries as appropriate.
+# ---------------------------------------------------------------------------
+authors:
+  - given-names: "Ruben"
+    name-particle: "van"
+    family-names: "Esch"
+    orcid: "https://orcid.org/0009-0005-5202-1633"
